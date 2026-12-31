@@ -1,6 +1,6 @@
 module github.com/ejfrick/cuts/stringsnap
 
-go 1.24
+go 1.25.0
 
 require (
 	github.com/junegunn/fzf v0.0.0-20240602000152-3ee1fc203406
@@ -19,6 +19,6 @@ require (
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	golang.org/x/sys v0.35.0 // indirect
-	golang.org/x/text v0.28.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
